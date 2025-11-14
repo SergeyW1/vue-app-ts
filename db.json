@@ -1,0 +1,89 @@
+{
+  "cards": [
+    {
+      "id": "1",
+      "title": "Чайник Xiaomi Kettle Pro",
+      "price": 3990,
+      "tags": [
+        "kitchen",
+        "smart"
+      ]
+    },
+    {
+      "id": "2",
+      "title": "Наушники Sony WH-CH720N",
+      "price": 10990,
+      "tags": [
+        "audio"
+      ]
+    },
+    {
+      "id": "3",
+      "title": "Монитор Samsung G5 27\"",
+      "price": 22500,
+      "tags": [
+        "monitor",
+        "gaming"
+      ]
+    },
+    {
+      "id": "4",
+      "title": "Кресло офисное Ikea Markus",
+      "price": 22999,
+      "tags": [
+        "home",
+        "work"
+      ]
+    }
+  ],
+  "profile": {
+    "id": 1,
+    "name": "Винсент",
+    "email": "vincent@example.com",
+    "balance": "120_000",
+    "favorites": [
+      1,
+      3
+    ]
+  },
+  "categories": [
+    {
+      "id": "1",
+      "name": "Разработка",
+      "alias": "Development",
+      "bookmarks": null
+    },
+    {
+      "id": "2",
+      "name": "Маркетинг",
+      "alias": "Marketing",
+      "bookmarks": null
+    },
+    {
+      "id": "3",
+      "name": "Дизайн",
+      "alias": "Design",
+      "bookmarks": null
+    },
+    {
+      "id": "cfeb",
+      "name": "Новая категория",
+      "alias": "new"
+    },
+    {
+      "id": "4462",
+      "name": "Новая категория",
+      "alias": "new"
+    },
+    {
+      "id": "316a",
+      "name": "Новая категория",
+      "alias": "new"
+    },
+    {
+      "id": "f935",
+      "name": "Новая категория",
+      "alias": "new"
+    }
+  ]
+}
